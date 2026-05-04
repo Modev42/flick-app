@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "177139816046",
+    "project_id": "flick-73e28",
+    "storage_bucket": "flick-73e28.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:177139816046:android:d86c8edb773bcfda68787f",
+        "android_client_info": {
+          "package_name": "com.example.flick"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxosweYwO0QF-nhMUhZhXt3Kmw4ozFS2c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
